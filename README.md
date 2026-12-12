@@ -1,6 +1,7 @@
 # MoneyTracker - Personal Bank CSV to Budget Analysis
 
 A C++ application for importing bank CSV files and generating comprehensive Excel budget spreadsheets with advanced categorization, financial analytics, and reporting.
+Processing is done locally to enhance privacy.
 
 > **Contribution Policy:** This project prohibits AI-assisted code and contributions. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
