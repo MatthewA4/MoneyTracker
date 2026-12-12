@@ -17,3 +17,10 @@ Commit messages
 Pull requests
 - Include a description of changes, testing performed, and any migration notes.
 - Ensure CI passes before merging.
+
+# No AI-Assisted Contributions
+
+This repository does not accept code, tests, documentation, issue reports, or pull request descriptions generated or assisted by AI tools (including LLMs, code-completion assistants, and autonomous coding agents).
+
+- All contributions must be written and understood directly by human authors.
+- Pull requests or issues suspected of being AI-generated may be closed without review.
